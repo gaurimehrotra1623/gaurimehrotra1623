@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+  <title id="title">Gauri Mehrotra — Research Profile</title>
+  <desc id="desc">An editorial research-report cover for work across machine learning, financial systems and data science.</desc>
+  <defs>
+    <pattern id="paper-grain" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".55" fill="#9A9589" opacity=".22"/>
+      <circle cx="17" cy="14" r=".45" fill="#9A9589" opacity=".16"/>
+    </pattern>
+    <clipPath id="right-clip"><rect x="824" y="0" width="376" height="350"/></clipPath>
+  </defs>
+  <rect width="1200" height="350" rx="8" fill="#F1EEE5"/>
+  <rect width="1200" height="350" rx="8" fill="url(#paper-grain)"/>
+  <path d="M34 28H1166" stroke="#A9A496" stroke-width="1"/>
+  <text x="38" y="19" fill="#65685D" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2.5">RESEARCH PROFILE</text>
+  <text x="1162" y="19" text-anchor="end" fill="#65685D" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2">VOL. 01  /  2026</text>
+
+  <text x="42" y="67" fill="#A6533C" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.4">FIELD NOTES  —  001</text>
+  <text x="38" y="145" fill="#202C29" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-2.8">Gauri</text>
+  <text x="38" y="211" fill="#202C29" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-2.8">Mehrotra<span fill="#A6533C">.</span></text>
+  <path d="M42 235H745" stroke="#B7B2A5"/>
+  <text x="42" y="266" fill="#34433D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="1.15">MACHINE LEARNING  /  FINANCIAL INTELLIGENCE</text>
+  <text x="42" y="293" fill="#65685D" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-style="italic">Finding signal in data. Understanding risk. Building intelligence.</text>
+  <text x="42" y="328" fill="#777568" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2">DATA SCIENCE     ·     STATISTICAL MODELLING     ·     FINANCIAL SYSTEMS</text>
+
+  <!-- Analytical plate: deliberately schematic, like a figure in a printed report. -->
+  <g clip-path="url(#right-clip)">
+    <rect x="824" y="0" width="376" height="350" fill="#263A34"/>
+    <path d="M824 28H1166M824 320H1166" stroke="#75847A" opacity=".65"/>
+    <text x="854" y="19" fill="#D8D6C9" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="2">FIG. 01  /  SIGNAL STUDY</text>
+    <text x="854" y="58" fill="#E9E5D9" font-family="Georgia, 'Times New Roman', serif" font-size="23">Patterns in</text>
+    <text x="854" y="84" fill="#E9E5D9" font-family="Georgia, 'Times New Roman', serif" font-size="23">uncertain systems.</text>
+    <g stroke="#708078" stroke-width=".8" opacity=".65">
+      <path d="M866 112V279M866 279H1154"/>
+      <path d="M866 154H1154M866 196H1154M866 238H1154" stroke-dasharray="2 5"/>
+      <path d="M923 112V279M980 112V279M1037 112V279M1094 112V279" stroke-dasharray="2 5"/>
+    </g>
+    <path d="M875 257C905 247 915 224 943 229S985 190 1010 202S1050 158 1075 170S1114 129 1145 137" stroke="#D28A68" stroke-width="2.2" fill="none"/>
+    <path d="M875 257C905 247 915 224 943 229S985 190 1010 202S1050 158 1075 170S1114 129 1145 137L1145 279H875Z" fill="#D28A68" opacity=".09"/>
+    <g fill="#E7D8B9" stroke="#263A34" stroke-width="1.5">
+      <circle cx="905" cy="235" r="4"/><circle cx="943" cy="229" r="4"/><circle cx="980" cy="205" r="4"/><circle cx="1010" cy="202" r="4"/><circle cx="1050" cy="166" r="4"/><circle cx="1075" cy="170" r="4"/><circle cx="1114" cy="139" r="4"/>
+    </g>
+    <g fill="#C7C8B8" font-family="Arial, Helvetica, sans-serif" font-size="8" letter-spacing="1.3">
+      <text x="866" y="299">OBSERVATION</text><text x="1154" y="299" text-anchor="end">INFERENCE</text>
+      <text x="854" y="341">ANALYTICAL WORK  /  OPEN QUESTIONS</text>
+    </g>
+    <path d="M1137 47h18M1146 38v18" stroke="#D28A68" stroke-width="1.2"/>
+  </g>
+  <path d="M808 28V322" stroke="#A9A496" stroke-width="1"/>
+</svg>
